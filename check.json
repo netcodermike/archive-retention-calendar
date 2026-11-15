@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "due": [
+      "Public notes"
+    ],
+    "next": "Demo exports"
+  }
+}
