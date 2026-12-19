@@ -19,3 +19,7 @@ Use [label, UTC calendar date in ISO format, days]. A review is due when its com
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `nextBatch`
+
+List every file due on the next future retention date. Return null if none remain. JSON input supports UTF-8 with or without a byte order mark.
